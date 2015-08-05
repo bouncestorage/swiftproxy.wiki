@@ -1,4 +1,4 @@
-This page lists applications known to have compatibility with SwiftProxy and any configuration needed to use them.  Usually one must explicitly set the endpoint and set TempAuth.
+This page lists applications known to have compatibility with SwiftProxy and any configuration needed to use them.  Usually one must explicitly set the endpoint and use TempAuth.
 
 ### [Apache jclouds](https://jclouds.apache.org/)
 
