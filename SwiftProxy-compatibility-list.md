@@ -8,7 +8,7 @@ properties.setProperty("jclouds.keystone.credential-type", "tempAuthCredentials"
 BlobStoreContext context = ContextBuilder
         .newBuilder("openstack-swift")
         .credentials(identity, credential)
-        .endpoint("http://127.0.0.1:8081/auth/v1.0")
+        .endpoint("http://127.0.0.1:8080/auth/v1.0")
         .overrides(properties)
         .buildView(BlobStoreContext.class);
 ```
@@ -16,5 +16,5 @@ BlobStoreContext context = ContextBuilder
 ### Swift client
 
 ```
-swift -A http://127.0.0.1:8081/auth/v1.0 -U identity -K credential list
+swift -A http://127.0.0.1:8080/auth/v1.0 -U identity -K credential list
 ```
