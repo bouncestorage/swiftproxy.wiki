@@ -1,5 +1,11 @@
 This page lists applications known to have compatibility with SwiftProxy and any configuration needed to use them.  Usually one must explicitly set the endpoint and use TempAuth.
 
+### Swift client
+
+```
+swift -A http://127.0.0.1:8080/auth/v1.0 -U identity -K credential list
+```
+
 ### [Apache jclouds](https://jclouds.apache.org/)
 
 ```java
@@ -11,10 +17,4 @@ BlobStoreContext context = ContextBuilder
         .endpoint("http://127.0.0.1:8080/auth/v1.0")
         .overrides(properties)
         .buildView(BlobStoreContext.class);
-```
-
-### Swift client
-
-```
-swift -A http://127.0.0.1:8080/auth/v1.0 -U identity -K credential list
 ```
