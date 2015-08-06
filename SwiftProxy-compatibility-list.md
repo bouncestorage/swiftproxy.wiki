@@ -16,5 +16,5 @@ BlobStoreContext context = ContextBuilder
 ### Swift client
 
 ```
-swift -A http://127.0.0.1:8081/auth/v1.0 -U local-identity -K remote-identity list
+swift -A http://127.0.0.1:8081/auth/v1.0 -U identity -K credential list
 ```
